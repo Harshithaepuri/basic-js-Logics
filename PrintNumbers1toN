@@ -1,0 +1,18 @@
+function Num(n){
+   for(let i=0;i<=n;i++)
+   {
+      console.log(i);
+   }
+}
+
+Num(10);
+
+
+// function num(n, i = 1){
+//     if( i > n) return;
+
+//     console.log(i);
+//     num(n, i+1);
+// }
+
+// num(10);
